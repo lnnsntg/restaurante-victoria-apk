@@ -4,7 +4,7 @@ Repositorio público de distribución de la aplicación Android de pedidos de **
 
 ## Descargar la última versión
 
-**[⬇️ Descargar APK v1.0.0 · 2026-12-30 17:33:28](https://github.com/lnnsntg/restaurante-victoria-apk/releases/download/v1.0.0-2026-12-30_17-33-28/restaurante-victoria-1.0.0-2026-12-30_17-33-28.apk)**
+**[⬇️ Descargar APK v1.0.0 · 2026-12-30 18:29:06](https://github.com/lnnsntg/restaurante-victoria-apk/releases/download/v1.0.0-2026-12-30_18-29-06/restaurante-victoria-1.0.0-2026-12-30_18-29-06.apk)**
 
 También puedes consultar todos los releases en [GitHub Releases](https://github.com/lnnsntg/restaurante-victoria-apk/releases).
 
@@ -13,13 +13,13 @@ También puedes consultar todos los releases en [GitHub Releases](https://github
 | Dato | Valor |
 | --- | --- |
 | Versión | `1.0.0` (versionCode `1`) |
-| Fecha y hora de compilación | `2026-12-30 17:33:28` (Europe/Madrid, UTC+1) |
-| Archivo | `restaurante-victoria-1.0.0-2026-12-30_17-33-28.apk` |
+| Fecha y hora de compilación | `2026-12-30 18:29:06` (Europe/Madrid, UTC+1) |
+| Archivo | `restaurante-victoria-1.0.0-2026-12-30_18-29-06.apk` |
 | Tamaño | 16,0 MB (16.042.611 bytes) |
 | Paquete | `com.restaurantevictoria.app` |
 | Firma | Debug (build de pruebas) |
-| SHA-256 | `cdb6b659b065568aae06d714c339636721d71e0d2877cd8645647118e1aa8e91` |
-| Release | [v1.0.0 · 2026-12-30 17:33:28](https://github.com/lnnsntg/restaurante-victoria-apk/releases/tag/v1.0.0-2026-12-30_17-33-28) |
+| SHA-256 | `24d69217ec37eed782fa61d86d543145658baa30f9f246e720bf6ad051251a1b` |
+| Release | [v1.0.0 · 2026-12-30 18:29:06](https://github.com/lnnsntg/restaurante-victoria-apk/releases/tag/v1.0.0-2026-12-30_18-29-06) |
 
 ## Instalación
 
@@ -38,6 +38,7 @@ También puedes consultar todos los releases en [GitHub Releases](https://github
 
 | Versión | Fecha y hora | Descarga |
 | --- | --- | --- |
+| v1.0.0 | 2026-12-30 18:29:06 | [APK](https://github.com/lnnsntg/restaurante-victoria-apk/releases/download/v1.0.0-2026-12-30_18-29-06/restaurante-victoria-1.0.0-2026-12-30_18-29-06.apk) · [Release](https://github.com/lnnsntg/restaurante-victoria-apk/releases/tag/v1.0.0-2026-12-30_18-29-06) |
 | v1.0.0 | 2026-12-30 17:33:28 | [APK](https://github.com/lnnsntg/restaurante-victoria-apk/releases/download/v1.0.0-2026-12-30_17-33-28/restaurante-victoria-1.0.0-2026-12-30_17-33-28.apk) · [Release](https://github.com/lnnsntg/restaurante-victoria-apk/releases/tag/v1.0.0-2026-12-30_17-33-28) |
 | v1.0.0 | 2026-12-30 16:16:50 | [APK](https://github.com/lnnsntg/restaurante-victoria-apk/releases/download/v1.0.0-2026-12-30_16-16-50/restaurante-victoria-1.0.0-2026-12-30_16-16-50.apk) · [Release](https://github.com/lnnsntg/restaurante-victoria-apk/releases/tag/v1.0.0-2026-12-30_16-16-50) |
 | v1.0.0 | 2026-12-30 15:55:28 | [APK](https://github.com/lnnsntg/restaurante-victoria-apk/releases/download/v1.0.0-2026-12-30_15-55-28/restaurante-victoria-1.0.0-2026-12-30_15-55-28.apk) · [Release](https://github.com/lnnsntg/restaurante-victoria-apk/releases/tag/v1.0.0-2026-12-30_15-55-28) |
